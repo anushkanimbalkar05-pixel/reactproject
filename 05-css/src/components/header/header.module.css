@@ -1,0 +1,22 @@
+.head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #000;
+    color: #fff;
+    margin-top: 20px;
+    height: 50px;
+    width: 100%;
+}
+
+.head button{
+    width: 100px;
+    height: 50px;
+    background-color: #fff;
+    color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
