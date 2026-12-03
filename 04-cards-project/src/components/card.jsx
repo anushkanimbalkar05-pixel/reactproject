@@ -1,32 +1,34 @@
 import React from 'react'
-import { Bookmark } from 'react-feather'
-const card = () => {
+import { Bookmark } from 'lucide-react'
+
+const Card = (props) => {
   return (
     <div>
-      <div className='card'>
+      <div className="card">
         <div className="top">
-          <img src="https://i.pinimg.com/originals/01/ca/da/01cada77a0a7d326d85b7969fe26a728.jpg" alt="Card Image"></img>
+          <img src={props.brandLogo} alt={`${props.companyName} Logo`} />
           <button>save<Bookmark size={12} /></button>
-          <div className="center">
-            <h3>Amazon<span>s days ago</span></h3>
-            <h2>senior UI/UX designer</h2>
-            <div>
-              <h4>part time</h4>
-              <h4>senior level</h4>
-            </div>
+        </div>
+
+        <div className="center">
+          <h3>{props.companyName} <span>{props.datePosted}</span></h3>
+          <h2>{props.post}</h2>
+          <div className="tag">
+            <h4>{props.tag1}</h4>
+            <h4>{props.tag2}</h4>
           </div>
-          <div className="bottom">
-              <div>
-                  <h3>$129/hr</h3>
-                  <p>mumbai,india</p>
-                </div>
-                <button>apply now</button>
-              
+        </div>
+
+        <div className="bottom">
+          <div>
+            <h3>{props.pay}</h3>
+            <p>{props.location}</p>
           </div>
-        </div>  
+          <button>apply now</button>
+        </div>
       </div>
     </div>
   )
 }
 
-export default card
+export default Card
